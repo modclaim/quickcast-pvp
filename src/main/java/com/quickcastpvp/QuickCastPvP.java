@@ -25,7 +25,7 @@ public class QuickCastPvP implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        LOGGER.info("[QuickCast PvP] Initializing client mod v1.0.3...");
+        LOGGER.info("[QuickCast PvP] Initializing client mod v1.0.4...");
 
         // 1. Load configuration (handles v1 -> v2 migration automatically)
         QuickCastConfig.load();

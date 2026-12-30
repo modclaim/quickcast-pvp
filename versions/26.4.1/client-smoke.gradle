@@ -1,0 +1,35 @@
+sourceSets {
+    smokeclient {
+        compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output + files('../fps booster/build/libs/max-fps-booster-1.1.1.jar')
+        runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output
+    }
+}
+loom {
+    mods {
+        quickcastpvp { sourceSet sourceSets.main }
+        modclaim_client_smoke { sourceSet sourceSets.smokeclient }
+    }
+    runs {
+        smokeClient {
+            client()
+            source sourceSets.smokeclient
+            runDir 'build/client-smoke'
+            vmArg '-Xmx768m'
+            programArgs '--username', 'ModclaimSmoke', '--width', '960', '--height', '640'
+        }
+    }
+}
+tasks.named('runSmokeClient').configure {
+    doFirst {
+        def run = file('build/client-smoke')
+        new File(run, 'mods').mkdirs()
+        copy { from '../fps booster/build/libs/max-fps-booster-1.1.1.jar'; from '../MoreEnchanted/build/libs/more_enchanted-1.0.1.jar'; into new File(run, 'mods') }
+        copy { from '../MoreEnchanted/build/smoke-server/world'; into new File(run, 'saves/ModclaimSmoke') }
+        new File(run, 'options.txt').text = 'renderDistance:2\nsimulationDistance:2\nmaxFps:60\n'
+        new File(run, 'smoke-result.txt').delete()
+    }
+    doLast {
+        def result = file('build/client-smoke/smoke-result.txt')
+        if (!result.exists() || !result.text.startsWith('PASS')) throw new GradleException('Client smoke failed; inspect logs.')
+    }
+}

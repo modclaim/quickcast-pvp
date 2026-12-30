@@ -32,9 +32,9 @@
 - `key.quickcastpvp.open_config`: `InputConstants.Type.KEYBOARD`, `InputConstants.UNKNOWN` (Unbound)
 
 ## 4. Pinned Dependencies Verification
-- Minecraft: `26.3`
-- Fabric Loader: `0.19.5`
-- Fabric API: `0.161.0+26.3`
-- YetAnotherConfigLib (YACL): `3.9.6+26.3-fabric`
-- Mod Menu: `21.0.0-beta.1`
+- Minecraft: `26.4.1`
+- Fabric Loader: `0.20.1`
+- Fabric API: `0.170.1+26.4.1`
+- YetAnotherConfigLib (YACL): `3.9.12+26.4-fabric`
+- Mod Menu: `22.0.0-rc.3`
 All dependencies remain the latest and fully compatible.

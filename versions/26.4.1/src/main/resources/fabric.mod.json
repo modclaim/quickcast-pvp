@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "quickcastpvp",
+  "version": "${version}",
+  "name": "QuickCast PvP",
+  "description": "Instantly switch to, cast/use/place, and restore Ender Pearls, Wind Charges, and End Crystals from your hotbar with cooldowns and in-game config.",
+  "authors": [
+    "modclaim"
+  ],
+  "contributors": [
+    "Vemppr"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/quickcast-pvp",
+    "sources": "https://github.com/modclaim/QuickCast-PvP",
+    "issues": "https://github.com/modclaim/QuickCast-PvP/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/quickcastpvp/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.quickcastpvp.QuickCastPvP"
+    ],
+    "modmenu": [
+      "com.quickcastpvp.integration.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "fabric-api": ">=0.170.1+26.4.1",
+    "yet_another_config_lib_v3": ">=3.9.12",
+    "java": ">=25"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

@@ -4,7 +4,7 @@
   <p><b>Lightning-fast, desync-free hotbar casting for competitive Minecraft PvP.</b></p>
 </div>
 
-**QuickCast PvP** is a lightweight, high-performance client-side Fabric mod for Minecraft 26.3 ("Wilderness Bound"). It enables players to bind keys or mouse buttons to instantly select, cast/use/place, and restore items from their hotbar in a single seamless action within 1–2 client ticks.
+**QuickCast PvP** is a lightweight, high-performance client-side Fabric mod for Minecraft 26.4.1 ("Deep Freeze - Hotfix"). It enables players to bind keys or mouse buttons to instantly select, cast/use/place, and restore items from their hotbar in a single seamless action within 1–2 client ticks.
 
 Designed specifically for competitive PvP environments, QuickCast PvP introduces no custom packet types, respects all vanilla cooldown and reach constraints, and operates with monotonic nanosecond precision to prevent desynchronization or misfires.
 
@@ -58,16 +58,16 @@ Designed specifically for competitive PvP environments, QuickCast PvP introduces
 
 ## Installation Requirements
 
-- **Minecraft**: `26.3` ("Wilderness Bound")
-- **Fabric Loader**: `>= 0.19.5`
+- **Minecraft**: `26.4.1` ("Deep Freeze - Hotfix")
+- **Fabric Loader**: `>= 0.20.1`
 - **Java**: `25`
 - **Required Dependencies**:
-  - [Fabric API](https://modrinth.com/mod/fabric-api) (`0.161.0+26.3` or newer)
-  - [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) (`3.9.6+26.3-fabric` or newer)
+  - [Fabric API](https://modrinth.com/mod/fabric-api) (`0.170.1+26.4.1` or newer)
+  - [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) (`3.9.12+26.4-fabric` or newer)
 - **Optional Dependencies**:
-  - [Mod Menu](https://modrinth.com/mod/modmenu) (`21.0.0-beta.1` or newer) for access via the "Mods" screen.
+  - [Mod Menu](https://modrinth.com/mod/modmenu) (`22.0.0-rc.3` or newer) for access via the "Mods" screen.
 
-Drop `quickcastpvp-1.0.3.jar` and required dependencies into your `.minecraft/mods` directory.
+Drop `quickcastpvp-1.0.4.jar` and required dependencies into your `.minecraft/mods` directory.
 
 ---
 
@@ -169,7 +169,7 @@ cd quickcastpvp
 ./gradlew build
 ```
 
-The compiled artifact will be located at `build/libs/quickcastpvp-1.0.3.jar`.
+The compiled artifact will be located at `build/libs/quickcastpvp-1.0.4.jar`.
 
 ## Maintenance release 1.0.3
 

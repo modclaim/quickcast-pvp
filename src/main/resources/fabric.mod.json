@@ -7,6 +7,9 @@
   "authors": [
     "modclaim"
   ],
+  "contributors": [
+    "Vemppr"
+  ],
   "contact": {
     "homepage": "https://modrinth.com/mod/quickcast-pvp",
     "sources": "https://github.com/modclaim/QuickCast-PvP",
@@ -24,10 +27,10 @@
     ]
   },
   "depends": {
-    "fabricloader": ">=0.19.5",
-    "minecraft": "~26.3",
-    "fabric-api": ">=0.161.0+26.3",
-    "yet_another_config_lib_v3": ">=3.9.6",
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "fabric-api": ">=0.170.1+26.4.1",
+    "yet_another_config_lib_v3": ">=3.9.12",
     "java": ">=25"
   },
   "suggests": {

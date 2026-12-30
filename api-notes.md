@@ -1,4 +1,4 @@
-# QuickCast PvP API Notes (Minecraft 26.3 Mojang Mappings)
+# QuickCast PvP API Notes (Minecraft 26.4.1 Mojang Mappings)
 
 ## 1. Hotbar Slot Selection & Synchronization
 - **Setting slot**: `player.getInventory().setSelectedSlot(slotIndex)` (slotIndex: 0..8).
